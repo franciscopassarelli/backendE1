@@ -1,4 +1,4 @@
-# 🛒 Shopping Cart Backend API
+# 🛒 Shopping Tenis Backend API
 
 API REST desarrollada con Node.js y Express para la gestión de un carrito de compras. Que será una tienda de productos tenis luego.
 
